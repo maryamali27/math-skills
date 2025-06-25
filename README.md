@@ -61,3 +61,6 @@ Standard Deviation: 14
 ## Testing
 
 You can test the program with any file containing integers, one per line. The output will match the format above. 
+
+## Done by :
+- Maryam Ali Hasan
